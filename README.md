@@ -3,6 +3,9 @@
 Applied Computer Science student at Bydgoszcz University of Science and Technology.
 I like AI, data and building things from start to finish.
 
+**Experience**
+- 💼 AI & Backend Engineer at Business App Development, a startup
+
 **Things I've built**
 - 🏠 [Apartment price estimator](https://github.com/antikiedr0/olx_apartment_project): scrapes OLX and Otodom, then a PyTorch model guesses the price
 - 📚 [Takezo](https://github.com/antikiedr0/takezo): type one sentence, get a whole course planned by AI
