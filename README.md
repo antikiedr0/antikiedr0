@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Maciej 👋
 
-<!--
-**antikiedr0/antikiedr0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied Computer Science student at Politechnika Bydgoska.
+I like AI, data and building things from start to finish.
 
-Here are some ideas to get you started:
+**Things I've built**
+- 🏠 [Apartment price estimator](https://github.com/antikiedr0/olx_apartment_project): scrapes OLX and Otodom, then a PyTorch model guesses the price
+- 📚 [Takezo](https://github.com/antikiedr0/takezo): type one sentence, get a whole course planned by AI
+- ✍️ [Digit recognizer](https://github.com/antikiedr0/handwritten-v2): draw a number, a neural net reads it
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Right now:** learning C++ properly, one LeetCode problem at a time.
+
+**Tools:** Python, PyTorch, FastAPI, TypeScript, React, Java, Spring Boot, PostgreSQL, Docker
+
+*One big step for a dwarf, but for a human it's normal.*
