@@ -1,6 +1,6 @@
 # Hi, I'm Maciej 👋
 
-Applied Computer Science student at Politechnika Bydgoska.
+Applied Computer Science student at Bydgoszcz University of Science and Technology.
 I like AI, data and building things from start to finish.
 
 **Things I've built**
