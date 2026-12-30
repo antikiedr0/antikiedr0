@@ -5,7 +5,8 @@ I like AI, data and building things from start to finish.
 
 **Experience**
 
-I worked as an AI and Backend Engineer at Business App Development, a startup.
+I worked as an AI and Backend Engineer at [Business Apps Platform](https://baplatform.pl/), a startup that makes web apps for companies.
+The AI chatbot on their website is my work.
 
 **Things I've built**
 - 🏠 [Apartment price estimator](https://github.com/antikiedr0/olx_apartment_project): scrapes OLX and Otodom, then a PyTorch model guesses the price
